@@ -5,6 +5,7 @@
 * Collected the published reference papers on the subject.
 * Successfully installed ns-3.25 on Ubuntu 16.04.
 * Synchronised the local repository with remote github repository.
+
 ### Week 2 (September 22-28, 2016)
 * Studied research papers on implementation of PIE.
 * Understand the parameters used in the algorithm.
