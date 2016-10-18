@@ -9,3 +9,12 @@
 ### Week 2 (September 22-28, 2016)
 * Studied research papers on implementation of PIE.
 * Understand the parameters used in the algorithm.
+
+### Week 3 (September 29- October 05, 2016)
+* Discussed with course instructor for existing files in ns-3.
+* Downloaded ns-3.26 for studying the code of PIE.
+
+### Week 4 (October 06-12, 2016)
+* Studied the codes at pie-queue-disc.cc and corellated with parameters used in paper.
+* Understand the flow of pie algorithm in ns-3.26.
+* 
