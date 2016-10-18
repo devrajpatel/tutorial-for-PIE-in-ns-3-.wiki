@@ -15,6 +15,11 @@
 * Downloaded ns-3.26 for studying the code of PIE.
 
 ### Week 4 (October 06-12, 2016)
-* Studied the codes at pie-queue-disc.cc and corellated with parameters used in paper.
+* Studied the codes of pie-queue-disc.cc and correlated it with parameters used in paper.
 * Understand the flow of pie algorithm in ns-3.26.
-* 
+* Started the documentation of tutorial for implementation of PIE in ns-3.
+
+### Week 5 (October 13-19, 2016)
+* Listed the attributes (like Mode, MeanPktSize, m_a,m_b, Tupdate, Supdate, QueueLimit, DequeueThreshold, QueueDelayReference, BurstAllowance etc) used in the codes.
+* Listed the functions (both public and private) like CalculateP(), DoDispose(), GetQueueSize(), DropEarly(), InitializeParams(), GetPacketSize(), SetMode(), GetMode() etc.
+* Verified the formula applied for calculation of drop probability in accordance with published paper.  
